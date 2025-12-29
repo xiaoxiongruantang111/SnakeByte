@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SnakeByte 贪吃蛇</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>SnakeByte 贪吃蛇</h1>
+    <div class="toolbar">
+      <div class="scoreboard">
+        <span>分数：<strong id="score">0</strong></span>
+        <span>最高分：<strong id="highScore">0</strong></span>
+      </div>
+      <div class="speed">
+        <label for="speedRange">速度</label>
+        <input id="speedRange" type="range" min="1" max="10" step="1" value="5" />
+        <span id="speedLabel">Lv 5</span>
+      </div>
+      <div class="buttons">
+        <button id="startBtn">开始/重开</button>
+        <button id="pauseBtn">暂停/继续</button>
+      </div>
+    </div>
+    <canvas id="game" width="480" height="480"></canvas>
+    <div class="help">
+      <p>方向键或 W/A/S/D 控制；鼠标点击/拖动方向；空格暂停；R 重开；存在其他蛇，互相碰撞会被击杀</p>
+    </div>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>
